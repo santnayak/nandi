@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  nandi:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    env_file:
+      - .env
+    ports:
+      - "7862:7862"
+    volumes:
+      - ./src:/app/src
